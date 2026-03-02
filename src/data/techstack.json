@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {
+      "name": "Languages",
+      "items": ["Python", "JavaScript", "Go"]
+    },
+    {
+      "name": "Frameworks & Runtimes",
+      "items": ["FastAPI", "Flask", "Node.js"]
+    },
+    {
+      "name": "Databases & Infrastructure",
+      "items": ["PostgreSQL", "DuckDB", "Docker", "Kubernetes", "AWS"]
+    },
+    {
+      "name": "AI & Machine Learning",
+      "items": ["LangChain", "DSPy", "RAG"]
+    }
+  ]
+}

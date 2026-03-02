@@ -1,0 +1,101 @@
+<section id="contact" class="contact-section fade-in">
+	<div class="contact-container">
+		<h2 class="mono-label">03. Next Steps</h2>
+		<h3 class="contact-title">Let's build something scalable.</h3>
+		<p class="contact-desc">
+			Whether it's a distributed system, an AI-powered engine, or a hardened cloud architecture, 
+			I'm always open to discussing technical challenges and new opportunities.
+		</p>
+		
+		<div class="cta-wrapper">
+			<a href="mailto:monokpe@gmail.com" class="btn-primary">Say Hello</a>
+			
+			<div class="social-links">
+				<a href="https://github.com/monokpe" target="_blank" rel="noopener">GitHub</a>
+				<span class="sep">/</span>
+				<a href="https://www.linkedin.com/in/james-onokpe/" target="_blank" rel="noopener">LinkedIn</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.contact-section {
+		padding: 120px 0;
+		text-align: center;
+	}
+
+	.contact-container {
+		max-width: 600px;
+		margin: 0 auto;
+	}
+
+	.mono-label {
+		font-family: var(--font-mono);
+		color: var(--accent);
+		font-size: 1rem;
+		text-transform: uppercase;
+		letter-spacing: 0.1em;
+		margin-bottom: 16px;
+	}
+
+	.contact-title {
+		font-family: var(--font-sans);
+		font-size: clamp(2rem, 5vw, 3rem);
+		font-weight: 800;
+		color: var(--text);
+		letter-spacing: -0.02em;
+		margin-bottom: 24px;
+	}
+
+	.contact-desc {
+		color: var(--text-muted);
+		font-size: 1.125rem;
+		line-height: 1.6;
+		margin-bottom: 48px;
+	}
+
+	.cta-wrapper {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 32px;
+	}
+
+	.btn-primary {
+		background: var(--accent);
+		color: var(--bg);
+		padding: 18px 48px;
+		border-radius: 8px;
+		font-weight: 700;
+		font-size: 1.125rem;
+		text-decoration: none;
+		transition: all 0.2s;
+		box-shadow: 0 10px 30px var(--accent-glow);
+	}
+
+	.btn-primary:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 15px 40px var(--accent-glow);
+		background: #0ea5e9;
+	}
+
+	.social-links {
+		display: flex;
+		gap: 16px;
+		font-family: var(--font-mono);
+		font-size: 0.875rem;
+	}
+
+	.social-links a {
+		color: var(--text-muted);
+		text-decoration: none;
+		transition: color 0.2s;
+	}
+
+	.social-links a:hover {
+		color: var(--accent);
+	}
+
+	.sep { color: var(--border); }
+</style>

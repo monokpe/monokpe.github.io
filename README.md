@@ -1,10 +1,10 @@
-# Astro Starter Kit: Basics
+# James Portfolio
 
 ```sh
 npm create astro@latest -- --template basics
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+> Personal portfolio built with Astro.
 
 ## 🚀 Project Structure
 

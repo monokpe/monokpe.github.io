@@ -1,0 +1,23 @@
+[
+  {
+    "name": "PhiBlock-API",
+    "highlight": "Hardened LLM security layer reducing prompt injection risks by implementing real-time compliance checks.",
+    "description": "A Production-Ready AI Prompt Compliance & Security Layer.",
+    "repo": "https://github.com/monokpe/PhiBlock-API",
+    "tags": ["Python", "FastAPI", "Docker", "Security"]
+  },
+  {
+    "name": "global-logistics-analyzer",
+    "highlight": "Unified fragmented logistics data into an AI-powered intelligence engine for real-time visibility.",
+    "description": "Global Logistics Analyzer is an AI-powered intelligence engine that unifies your logistics data.",
+    "repo": "https://github.com/monokpe/global-logistics-analyzer",
+    "tags": ["Python", "LangChain", "PostgreSQL", "AWS"]
+  },
+  {
+    "name": "Recursia",
+    "highlight": "Shifted LLM development from fragile prompting to robust software engineering using DSPy-driven recursive optimization.",
+    "description": "A next-generation social media monitor that moves beyond linear keywords into Recursive Language Model (RLM) investigation. Built for the 2026 AI landscape, it leverages DSPy to shift LLM development from fragile prompt engineering to robust software 'programming.'",
+    "repo": "https://github.com/monokpe/Recursia",
+    "tags": ["Python", "DSPy", "RAG", "DuckDB"]
+  }
+]

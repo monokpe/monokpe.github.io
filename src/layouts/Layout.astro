@@ -2,22 +2,165 @@
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		
+		<!-- SEO -->
+		<meta name="description" content="James Onokpe — Backend, AI & Cloud Engineer building high-performance systems. Python, FastAPI, AWS, DSPy." />
+		<meta property="og:title" content="James Onokpe — Backend & AI Engineer" />
+		<meta property="og:description" content="Engineering the backend so the product works. Specialist in Python, Cloud Infrastructure, and AI/RAG systems." />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://james-onokpe.dev" />
+		
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+		
+		<title>James Onokpe — Backend & AI Engineer</title>
 	</head>
 	<body>
-		<slot />
+		<header>
+			<div class="nav">
+				<a class="brand" href="/">
+					<span class="brand-accent">James</span> Onokpe
+				</a>
+				<nav>
+					<div class="nav-links">
+						<a href="#projects">Projects</a>
+						<a href="#about">About</a>
+						<a href="#contact">Contact</a>
+					</div>
+					<div class="nav-social">
+						<a href="https://github.com/monokpe" target="_blank" rel="noopener" aria-label="GitHub">
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.94 5.28.94 11.56c0 4.73 3.07 8.74 7.33 10.16.54.1.74-.24.74-.52 0-.26-.01-1-.02-1.95-2.98.65-3.61-1.44-3.61-1.44-.49-1.23-1.2-1.56-1.2-1.56-.98-.67.07-.66.07-.66 1.08.08 1.65 1.11 1.65 1.11.96 1.65 2.52 1.17 3.13.9.1-.7.38-1.17.69-1.44-2.38-.27-4.88-1.19-4.88-5.29 0-1.17.42-2.12 1.1-2.87-.11-.27-.48-1.36.1-2.83 0 0 .9-.29 2.95 1.1a10.2 10.2 0 0 1 2.69-.36c.91 0 1.82.12 2.67.36 2.05-1.39 2.94-1.1 2.94-1.1.58 1.47.21 2.56.1 2.83.68.75 1.1 1.7 1.1 2.87 0 4.11-2.51 5.02-4.9 5.28.39.34.73 1.02.73 2.06 0 1.49-.01 2.69-.01 3.06 0 .28.19.62.75.52 4.26-1.42 7.33-5.43 7.33-10.16C23.06 5.28 18.27.5 12 .5z"/></svg>
+						</a>
+						<a href="https://www.linkedin.com/in/james-onokpe/" target="_blank" rel="noopener" aria-label="LinkedIn">
+							<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+						</a>
+					</div>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<slot />
+		</main>
+
+		<footer>
+			<div class="foot">
+				<div class="foot-left">© {new Date().getFullYear()} James Onokpe</div>
+				<div class="foot-right">Built with <a href="https://astro.build" target="_blank">Astro</a> · Deployed on Cloud</div>
+			</div>
+		</footer>
 	</body>
 </html>
 
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
+<style is:global>
+	:root{
+		--bg: #0a0f1a;
+		--surface: #111827;
+		--surface-lighter: rgba(255,255,255,0.03);
+		--accent: #22d3ee;
+		--accent-glow: rgba(34, 211, 238, 0.15);
+		--text: #f3f4f6;
+		--text-muted: #94a3b8;
+		--border: rgba(255,255,255,0.08);
+		--font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+		--font-mono: 'JetBrains Mono', monospace;
+	}
+
+	*{box-sizing:border-box}
+
+	html,body{
+		height:100%;
+		margin:0;
+		font-family: var(--font-sans);
+		background: var(--bg);
+		color: var(--text);
+		scroll-behavior: smooth;
+		-webkit-font-smoothing: antialiased;
+	}
+
+	header{
+		position: sticky;
+		top: 0;
+		z-index: 50;
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
+		border-bottom: 1px solid var(--border);
+		background: rgba(10, 15, 26, 0.8);
+	}
+
+	.nav{
+		max-width:1100px;
+		margin:0 auto;
+		display:flex;
+		align-items:center;
+		justify-content:space-between;
+		padding:16px 24px;
+	}
+
+	.brand{
+		font-size: 1.25rem;
+		font-weight:700;
+		color:inherit;
+		text-decoration:none;
+		letter-spacing: -0.02em;
+	}
+	.brand-accent{color: var(--accent)}
+
+	nav{display: flex; align-items: center; gap: 32px}
+	.nav-links{display: flex; gap: 24px}
+	.nav-links a{
+		color: var(--text-muted);
+		text-decoration: none;
+		font-size: 0.9375rem;
+		font-weight: 500;
+		transition: color 0.2s;
+	}
+	.nav-links a:hover{color: var(--accent)}
+
+	.nav-social{display: flex; gap: 16px; align-items: center; border-left: 1px solid var(--border); padding-left: 24px}
+	.nav-social a{color: var(--text-muted); transition: color 0.2s}
+	.nav-social a:hover{color: var(--text)}
+
+	main{
+		max-width: 1100px;
+		margin: 0 auto;
+		padding: 0 24px;
+	}
+
+	footer{
+		border-top: 1px solid var(--border);
+		padding: 40px 24px;
+		margin-top: 80px;
+	}
+	.foot{
+		max-width:1100px;
+		margin:0 auto;
+		display: flex;
+		justify-content: space-between;
+		color: var(--text-muted);
+		font-size: 0.875rem;
+	}
+	.foot a{color: inherit; text-decoration: underline; text-underline-offset: 4px}
+	.foot a:hover{color: var(--text)}
+
+	/* Universal Animations */
+	.fade-in {
+		animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+		opacity: 0;
+	}
+	@keyframes fadeIn {
+		from { opacity: 0; transform: translateY(10px); }
+		to { opacity: 1; transform: translateY(0); }
+	}
+
+	@media (max-width: 640px) {
+		.nav-links{display: none}
+		.nav-social{border: none; padding: 0}
 	}
 </style>
